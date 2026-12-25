@@ -1,0 +1,13 @@
+# JitPack build configuration.
+#
+# The Gradle project lives in `android/`, so the install step changes into it
+# first. JitPack sets GROUP (com.github.<user>), ARTIFACT (<repo>) and VERSION
+# (the tag being built) as environment variables; they are forwarded as Gradle
+# properties so the published POM carries the coordinates JitPack serves.
+#
+# Resulting coordinates:  com.github.<user>.<repo>:mobilesecurity:<tag>
+jdk:
+  - openjdk21
+
+install:
+  - cd android && ./gradlew :mobilesecurity:publishToMavenLocal -PGROUP=$GROUP.$ARTIFACT -PVERSION_NAME=$VERSION --no-daemon

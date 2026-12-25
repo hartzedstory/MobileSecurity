@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Override any of these by declaring the same name in the host app's
+      res/values/strings.xml — the app's resources take precedence.
+    -->
+    <string name="mobilesecurity_alert_title">Security warning</string>
+    <string name="mobilesecurity_alert_exit">Quit app</string>
+
+    <string name="mobilesecurity_capture_warning">Screen recording is not allowed while using this app.</string>
+
+    <string name="mobilesecurity_violation_emulator">This app is running on an emulator, which is not permitted.</string>
+    <string name="mobilesecurity_violation_root_binaries">Superuser access was detected on this device.</string>
+    <string name="mobilesecurity_violation_suspicious_app">A suspicious app was detected on this device.</string>
+    <string name="mobilesecurity_violation_suspicious_system_path">An unexpected system path was detected; this device may have been modified.</string>
+    <string name="mobilesecurity_violation_writable_system_path">System files can be modified; this device may be rooted.</string>
+    <string name="mobilesecurity_violation_test_keys">This device is running an unofficial system build.</string>
+    <string name="mobilesecurity_violation_dangerous_property">This device is configured with insecure system properties.</string>
+    <string name="mobilesecurity_violation_injected_library">A suspicious library was injected into this app.</string>
+    <string name="mobilesecurity_violation_debugger">A debugger is attached to this app.</string>
+    <string name="mobilesecurity_violation_sideloaded">This app was installed from an unofficial source.</string>
+    <string name="mobilesecurity_violation_selinux_permissive">This device\'s security policy is not being enforced.</string>
+    <string name="mobilesecurity_violation_unknown">An unidentified integrity violation was detected.</string>
+</resources>

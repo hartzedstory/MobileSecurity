@@ -1,0 +1,16 @@
+/* MobileSecurity — English */
+
+"MobileSecurity.alert.title" = "Security warning";
+"MobileSecurity.alert.exit" = "Quit app";
+
+"MobileSecurity.capture.warning" = "Screen recording is not allowed while using this app.";
+
+"MobileSecurity.violation.simulator" = "This app is running in a simulator, which is not permitted.";
+"MobileSecurity.violation.sideloaded" = "This app was installed from an unofficial source.";
+"MobileSecurity.violation.suspiciousApp" = "A suspicious app was detected on this device.";
+"MobileSecurity.violation.suspiciousSystemPath" = "An unexpected system path was detected; this device may have been modified.";
+"MobileSecurity.violation.writableSystemPath" = "System files can be modified; this device may be jailbroken.";
+"MobileSecurity.violation.suspiciousSymlink" = "A suspicious symbolic link was detected on this system.";
+"MobileSecurity.violation.injectedLibrary" = "A suspicious dynamic library was injected into this app.";
+"MobileSecurity.violation.forkable" = "This app can spawn processes, which indicates the sandbox is not enforced.";
+"MobileSecurity.violation.unknown" = "An unidentified integrity violation was detected.";

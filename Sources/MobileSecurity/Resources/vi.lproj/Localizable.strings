@@ -1,0 +1,16 @@
+/* MobileSecurity — Tiếng Việt */
+
+"MobileSecurity.alert.title" = "Cảnh báo bảo mật";
+"MobileSecurity.alert.exit" = "Thoát ứng dụng";
+
+"MobileSecurity.capture.warning" = "Không được phép quay màn hình khi đang sử dụng ứng dụng này.";
+
+"MobileSecurity.violation.simulator" = "Ứng dụng đang chạy trên môi trường giả lập, không được phép sử dụng.";
+"MobileSecurity.violation.sideloaded" = "Ứng dụng được cài đặt từ nguồn không chính thống.";
+"MobileSecurity.violation.suspiciousApp" = "Phát hiện ứng dụng đáng ngờ trên thiết bị.";
+"MobileSecurity.violation.suspiciousSystemPath" = "Phát hiện đường dẫn hệ thống bất thường, thiết bị có thể đã bị can thiệp.";
+"MobileSecurity.violation.writableSystemPath" = "File hệ thống có thể bị chỉnh sửa, thiết bị có thể đã bị jailbreak.";
+"MobileSecurity.violation.suspiciousSymlink" = "Phát hiện symbolic link đáng ngờ trên hệ thống.";
+"MobileSecurity.violation.injectedLibrary" = "Phát hiện dynamic library đáng ngờ được inject vào ứng dụng.";
+"MobileSecurity.violation.forkable" = "Ứng dụng có thể tạo tiến trình con, cho thấy sandbox không được thực thi.";
+"MobileSecurity.violation.unknown" = "Phát hiện vi phạm toàn vẹn không xác định.";

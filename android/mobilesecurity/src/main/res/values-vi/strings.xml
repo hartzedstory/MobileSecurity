@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mobilesecurity_alert_title">Cảnh báo bảo mật</string>
+    <string name="mobilesecurity_alert_exit">Thoát ứng dụng</string>
+
+    <string name="mobilesecurity_capture_warning">Không được phép quay màn hình khi đang sử dụng ứng dụng này.</string>
+
+    <string name="mobilesecurity_violation_emulator">Ứng dụng đang chạy trên môi trường giả lập, không được phép sử dụng.</string>
+    <string name="mobilesecurity_violation_root_binaries">Phát hiện quyền truy cập superuser trên thiết bị.</string>
+    <string name="mobilesecurity_violation_suspicious_app">Phát hiện ứng dụng đáng ngờ trên thiết bị.</string>
+    <string name="mobilesecurity_violation_suspicious_system_path">Phát hiện đường dẫn hệ thống bất thường, thiết bị có thể đã bị can thiệp.</string>
+    <string name="mobilesecurity_violation_writable_system_path">File hệ thống có thể bị chỉnh sửa, thiết bị có thể đã bị root.</string>
+    <string name="mobilesecurity_violation_test_keys">Thiết bị đang chạy bản hệ thống không chính thống.</string>
+    <string name="mobilesecurity_violation_dangerous_property">Thiết bị được cấu hình với các thuộc tính hệ thống không an toàn.</string>
+    <string name="mobilesecurity_violation_injected_library">Phát hiện thư viện đáng ngờ được inject vào ứng dụng.</string>
+    <string name="mobilesecurity_violation_debugger">Phát hiện trình gỡ lỗi đang gắn vào ứng dụng.</string>
+    <string name="mobilesecurity_violation_sideloaded">Ứng dụng được cài đặt từ nguồn không chính thống.</string>
+    <string name="mobilesecurity_violation_selinux_permissive">Chính sách bảo mật của thiết bị không được thực thi.</string>
+    <string name="mobilesecurity_violation_unknown">Phát hiện vi phạm toàn vẹn không xác định.</string>
+</resources>

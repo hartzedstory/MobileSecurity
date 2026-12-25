@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Swift / SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/*/build/
+android/local.properties
+android/.idea/
+android/captures/
+android/.kotlin/
+*.iml
+
+# Java
+*.class
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Generated documentation
+*.doccarchive/

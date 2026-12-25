@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Needed so the SUSPICIOUS_APPS check can see whether a root manager or
+      hooking framework is installed. Android 11 (API 30) hides other packages
+      by default; the queries block lists exactly the packages the check looks
+      for, which avoids the broad QUERY_ALL_PACKAGES permission and the Play
+      policy review that comes with it.
+
+      Keep this list in sync with Integrity.SUSPICIOUS_PACKAGES.
+    -->
+    <queries>
+        <package android:name="com.topjohnwu.magisk" />
+        <package android:name="io.github.huskydg.magisk" />
+        <package android:name="me.weishu.kernelsu" />
+        <package android:name="me.bmax.apatch" />
+        <package android:name="eu.chainfire.supersu" />
+        <package android:name="com.koushikdutta.superuser" />
+        <package android:name="com.noshufou.android.su" />
+        <package android:name="com.thirdparty.superuser" />
+        <package android:name="com.yellowes.su" />
+        <package android:name="de.robv.android.xposed.installer" />
+        <package android:name="org.lsposed.manager" />
+        <package android:name="io.va.exposed" />
+        <package android:name="com.saurik.substrate" />
+        <package android:name="com.devadvance.rootcloak" />
+        <package android:name="com.devadvance.rootcloakplus" />
+        <package android:name="com.formyhm.hideroot" />
+        <package android:name="com.amphoras.hidemyroot" />
+        <package android:name="com.zachspong.temprootremovejb" />
+        <package android:name="com.chelpus.lackypatch" />
+        <package android:name="com.ramdroid.appquarantine" />
+        <package android:name="com.android.vending.billing.InAppBillingService.LUCK" />
+        <package android:name="com.dimonvideo.luckypatcher" />
+        <package android:name="com.guoshi.httpcanary" />
+        <package android:name="com.minhui.networkcapture" />
+    </queries>
+
+</manifest>
